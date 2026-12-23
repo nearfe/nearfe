@@ -1,11 +1,9 @@
-### Hi there 👋
+## nearfe
 
-- 🔭 I’m currently working on Minecraft plugins, custom Spigot forks, and modded clients  
-- 🌱 I’m currently learning more about Spigot internals and packet-level manipulation  
-- 💬 Discord: hitblocking 
-- 🧱 Minecraft: nirfe 
+I like making things fast, and taking them apart to see how they work.
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=nearfe" alt="Profile Views" /> </p>
+Mostly writing Rust these days. I care about the small stuff: input delay, stiff animations, that one bad frame.
 
-[![My Skills](https://skillicons.dev/icons?i=java,kotlin,gradle,idea,linux,mysql,mongodb,redis,bash,github)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=rust,java,kotlin,linux,mysql,mongodb,redis,bash)](https://skillicons.dev)
 
+Discord `hitblocking` · Minecraft `nirfe`
